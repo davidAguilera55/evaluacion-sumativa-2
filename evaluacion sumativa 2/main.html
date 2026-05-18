@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluacion 2 Aguilera</title>
+    <link rel="stylesheet" href="css/styleMain.css">
+    <script src="js/scriptMain.js"></script>
+</head>
+<body>
+    <h2>Validación de formularios</h2>
+    <div class="formulario">
+        <input type="text" id="inputUno" placeholder="Texto 1"><br/>
+        <input type="text" id="inputDos" placeholder="Texto 2"><br/>
+        <div class="formularioChecks">
+            <label><input type="checkbox" id="checkUno">Opción 1</label>
+            <label><input type="checkbox" id="checkDos">Opción 2</label>
+        </div>
+    <select id="seleccion">
+        <option value="">Seleccione</option>
+        <option value="a">Opción A</option>
+        <option value="b">Opción B</option>
+        <option value="c">Opción C</option>
+    </select>
+    <input type="button" value="enviar" onclick="validarFormulario()">
+    </div>
+
+    <h2>Verificación de fechas</h2>
+    <div class="formulario">
+        <label>Fecha de inicio</label>
+        <input type="date" id="fechaInicio"><br/>
+        <label>Fecha de cierre</label>
+        <input type="date" id="fechaCierre"><br/>
+        <input type="button" value="verificar" onclick="verificarFechas()">
+    </div>
+
+    <h2>Modificación con JS</h2>
+    <div class="formulario">
+        <p id="textoJS">Texto de ejemplo</p>
+        <input type="button" value="Texto grande" onclick="hacerGrande()">
+        <input type="button" value="Texto rojo" onclick="hacerRojo()">
+        <input type="button" value="Ocultar texto" onclick="ocultarTexto()">
+        <input type="button" value="Mostrar texto" onclick="mostrarTexto()">
+        <input type="button" value="Restaurar" onclick="restaurar()">
+    </div>
+</body>
+</html>
